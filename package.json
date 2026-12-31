@@ -1,0 +1,19 @@
+{
+  "name": "uptime-board",
+  "version": "1.0.0",
+  "description": "Website uptime monitoring backend",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.14.2"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
