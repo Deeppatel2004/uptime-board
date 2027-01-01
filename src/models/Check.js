@@ -1,3 +1,4 @@
+
 import mongoose from "mongoose";
 
 const checkSchema = new mongoose.Schema(
@@ -25,6 +26,12 @@ const checkSchema = new mongoose.Schema(
   {
     timestamps: true,
   },
+);
+
+// Automatically expire check records after 30 days
+checkSchema.index(
+  { createdAt: 1 },
+  { expireAfterSeconds: 30 * 24 * 60 * 60 },
 );
 
 export const Check = mongoose.model("Check", checkSchema);
