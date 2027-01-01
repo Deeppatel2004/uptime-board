@@ -106,7 +106,7 @@ router.get("/:url", async (req, res, next) => {
 
     const uptimePercent = checks.length
       ? Number(((upCount / checks.length) * 100).toFixed(2))
-      : 0;
+      : null;
 
     res.json({
       url,
